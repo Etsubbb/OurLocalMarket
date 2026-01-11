@@ -78,4 +78,6 @@ Payment Method: Payment,  to the farmer at the time of delivery or pickup
 
 ## Contributing
 - Fork → branch → PR. Keep changes small and descriptive.
+## Contributors
+-Etsubdink Dereje (https://github.com/Etsubbb)
 
